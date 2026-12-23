@@ -1,0 +1,4 @@
+interface:
+  display_name: "Illustrator 通用排版"
+  short_description: "用单文件 JSX 排版图表、图文和多分图，导出可编辑 AI 和高清 PNG，按需制作 PPT"
+  default_prompt: "请用 $illustrator-figures 按当前素材统一版面、字体、间距与配色，生成可独立运行的单文件 JSX，供我在 Illustrator 中导出 AI 和高清 PNG。"

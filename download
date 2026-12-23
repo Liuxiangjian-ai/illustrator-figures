@@ -1,0 +1,10 @@
+# Local exports created by the example jobs
+AI_output/
+AI_output_[0-9]*/
+
+# Python and desktop files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db

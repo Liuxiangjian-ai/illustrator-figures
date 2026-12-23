@@ -1,0 +1,4 @@
+# Python 3.10+. Used for PDF intake, raster inspection and AI/PNG verification.
+Pillow
+pypdfium2
+# Optional editable PPT grouping requires lxml. See docs/USAGE.md.

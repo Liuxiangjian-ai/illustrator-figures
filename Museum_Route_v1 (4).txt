@@ -1,0 +1,32 @@
+-
+Arrow 01 - Entrance to Gallery
+Arrow 01 - Entrance to Gallery
+Arrow 02 - Gallery to Shop
+Arrow 02 - Gallery to Shop
+Arrow 03 - Shop to Exit
+Arrow 03 - Shop to Exit
+-
+Stop 01 - Entrance
+Stop 01 - Entrance
+Stop 01 - Entrance
+Stop 01 - Entrance
+Stop 01 - Entrance
+Stop 01 - Entrance
+Stop 01 - Entrance
+Stop 01 - Entrance
+Stop 01 - Entrance
+Stop 02 - Gallery
+Stop 02 - Gallery
+Stop 02 - Gallery
+Stop 02 - Gallery
+Stop 02 - Gallery
+Stop 03 - Shop
+Stop 03 - Shop
+Stop 03 - Shop
+Stop 03 - Shop
+Stop 04 - Exit
+Stop 04 - Exit
+Stop 04 - Exit
+Stop 04 - Exit
+Stop 04 - Exit
+Stop 04 - Exit

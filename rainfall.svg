@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81.13889mm" height="57.50278mm" viewBox="0 0 230 163">
+<title>Rainfall</title>
+<desc>Synthetic weekly observations for a layout demonstration.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g id="Rainfall">
+<g data-name="Frame">
+<text x="86.4415" y="15" font-family="Times New Roman, sans-serif" font-size="11.8" font-weight="700" fill="#1C1A22">Rainfall (mm)</text>
+</g>
+<g data-name="Scale">
+<path d="M32 40 L32 139 L214 139" fill="none" stroke="#1E1E1E" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M29 139 L32 139" fill="none" stroke="#1E1E1E" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="19.25" y="142.1" font-family="Times New Roman, sans-serif" font-size="9.5" font-weight="400" fill="#111111">0</text>
+<path d="M29 114.25 L32 114.25" fill="none" stroke="#1E1E1E" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="19.25" y="117.35" font-family="Times New Roman, sans-serif" font-size="9.5" font-weight="400" fill="#111111">5</text>
+<path d="M29 89.5 L32 89.5" fill="none" stroke="#1E1E1E" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="14.5" y="92.6" font-family="Times New Roman, sans-serif" font-size="9.5" font-weight="400" fill="#111111">10</text>
+<path d="M29 64.75 L32 64.75" fill="none" stroke="#1E1E1E" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="14.5" y="67.85" font-family="Times New Roman, sans-serif" font-size="9.5" font-weight="400" fill="#111111">15</text>
+<path d="M29 40 L32 40" fill="none" stroke="#1E1E1E" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="14.5" y="43.1" font-family="Times New Roman, sans-serif" font-size="9.5" font-weight="400" fill="#111111">20</text>
+<text x="36.499" y="153" font-family="Times New Roman, sans-serif" font-size="9" font-weight="400" fill="#111111">Mon</text>
+<text x="64.162" y="153" font-family="Times New Roman, sans-serif" font-size="9" font-weight="400" fill="#111111">Tue</text>
+<text x="88.8655" y="153" font-family="Times New Roman, sans-serif" font-size="9" font-weight="400" fill="#111111">Wed</text>
+<text x="115.751" y="153" font-family="Times New Roman, sans-serif" font-size="9" font-weight="400" fill="#111111">Thu</text>
+<text x="143.7485" y="153" font-family="Times New Roman, sans-serif" font-size="9" font-weight="400" fill="#111111">Fri</text>
+<text x="169.25" y="153" font-family="Times New Roman, sans-serif" font-size="9" font-weight="400" fill="#111111">Sat</text>
+<text x="193.9975" y="153" font-family="Times New Roman, sans-serif" font-size="9" font-weight="400" fill="#111111">Sun</text>
+</g>
+<g data-name="Coast">
+<path d="M77 23 L84 23 L84 29 L77 29 Z" fill="#5D5088" stroke="#413A51" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="29.5" font-family="Times New Roman, sans-serif" font-size="9" font-weight="400" fill="#14131F">Coast</text>
+<path d="M37.5 69.7 L45 69.7 L45 139 L37.5 139 Z" fill="#5D5088" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63.5 109.3 L71 109.3 L71 139 L63.5 139 Z" fill="#5D5088" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M89.5 129.1 L97 129.1 L97 139 L89.5 139 Z" fill="#5D5088" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115.5 49.9 L123 49.9 L123 139 L115.5 139 Z" fill="#5D5088" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M141.5 94.45 L149 94.45 L149 139 L141.5 139 Z" fill="#5D5088" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167.5 119.2 L175 119.2 L175 139 L167.5 139 Z" fill="#5D5088" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M193.5 74.65 L201 74.65 L201 139 L193.5 139 Z" fill="#5D5088" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-name="Inland">
+<path d="M127 23 L134 23 L134 29 L127 29 Z" fill="#ACB7D5" stroke="#413A51" stroke-width="0.45" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="137" y="29.5" font-family="Times New Roman, sans-serif" font-size="9" font-weight="400" fill="#14131F">Inland</text>
+<path d="M45 99.4 L52.5 99.4 L52.5 139 L45 139 Z" fill="#ACB7D5" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71 119.2 L78.5 119.2 L78.5 139 L71 139 Z" fill="#ACB7D5" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M97 124.15 L104.5 124.15 L104.5 139 L97 139 Z" fill="#ACB7D5" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M123 79.6 L130.5 79.6 L130.5 139 L123 139 Z" fill="#ACB7D5" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M149 114.25 L156.5 114.25 L156.5 139 L149 139 Z" fill="#ACB7D5" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175 129.1 L182.5 129.1 L182.5 139 L175 139 Z" fill="#ACB7D5" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M201 104.35 L208.5 104.35 L208.5 139 L201 139 Z" fill="#ACB7D5" stroke="#413A51" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+</svg>

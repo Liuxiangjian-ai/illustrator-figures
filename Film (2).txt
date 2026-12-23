@@ -1,0 +1,316 @@
+-
+-
+Ref and printed value
+Ref and printed value
+F1 and printed value
+F1 and printed value
+F2 and printed value
+F2 and printed value
+F3 and printed value
+F3 and printed value
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+-
+-
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+Ref uptake
+Ref uptake
+Ref uptake
+Ref uptake
+Ref uptake
+Ref uptake
+Ref uptake
+Ref uptake
+Ref uptake
+Ref uptake
+F1 uptake
+F1 uptake
+F1 uptake
+F1 uptake
+F1 uptake
+F1 uptake
+F1 uptake
+F1 uptake
+F1 uptake
+F1 uptake
+F2 uptake
+F2 uptake
+F2 uptake
+F2 uptake
+F2 uptake
+F2 uptake
+F2 uptake
+F2 uptake
+F2 uptake
+F2 uptake
+F3 uptake
+F3 uptake
+F3 uptake
+F3 uptake
+F3 uptake
+F3 uptake
+F3 uptake
+F3 uptake
+F3 uptake
+F3 uptake
+F3 uptake
+Ref key
+Ref key
+Ref key
+F1 key
+F1 key
+F1 key
+F2 key
+F2 key
+F2 key
+F3 key
+F3 key
+F3 key
+-
+-
+Ref wash comparison
+Ref wash comparison
+F1 wash comparison
+F1 wash comparison
+F2 wash comparison
+F2 wash comparison
+F3 wash comparison
+F3 wash comparison
+10 washes key
+10 washes key
+10 washes key
+10 washes key
+10 washes key
+50 washes key
+50 washes key
+50 washes key
+50 washes key
+50 washes key
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+-
+-
+Ref retention
+Ref retention
+Ref retention
+Ref retention
+Ref retention
+Ref retention
+Ref retention
+Ref retention
+Ref retention
+Ref retention
+Ref retention
+Ref retention
+F1 retention
+F1 retention
+F1 retention
+F1 retention
+F1 retention
+F1 retention
+F1 retention
+F1 retention
+F1 retention
+F1 retention
+F1 retention
+F1 retention
+F2 retention
+F2 retention
+F2 retention
+F2 retention
+F2 retention
+F2 retention
+F2 retention
+F2 retention
+F2 retention
+F2 retention
+F2 retention
+F2 retention
+F3 retention
+F3 retention
+F3 retention
+F3 retention
+F3 retention
+F3 retention
+F3 retention
+F3 retention
+F3 retention
+F3 retention
+F3 retention
+F3 retention
+F3 retention
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+-
+-
+Ref and error bar
+Ref and error bar
+Ref and error bar
+Ref and error bar
+F1 and error bar
+F1 and error bar
+F1 and error bar
+F1 and error bar
+F2 and error bar
+F2 and error bar
+F2 and error bar
+F2 and error bar
+F3 and error bar
+F3 and error bar
+F3 and error bar
+F3 and error bar
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+-
+-
+Ref spectrum
+Ref spectrum
+F1 spectrum
+F1 spectrum
+F2 spectrum
+F2 spectrum
+F3 spectrum
+F3 spectrum
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+Y axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis
+X axis

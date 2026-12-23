@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="63mm" viewBox="0 0 510.23622 178.58268">
+<title>Daily high temperature and rainfall</title>
+<desc>Synthetic weekly observations for a layout demonstration.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g id="A_-_Daily_high">
+<g data-name="Panel heading">
+<text x="12" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#11293D">a</text>
+<text x="34" y="20" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#11293D">Daily high (°C)</text>
+</g>
+<g data-name="Grid">
+<path d="M34 108.5 L245 108.5" fill="none" stroke="#D7E1E6" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34 84 L245 84" fill="none" stroke="#D7E1E6" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34 59.5 L245 59.5" fill="none" stroke="#D7E1E6" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34 35 L245 35" fill="none" stroke="#D7E1E6" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-name="Axes and ticks">
+<path d="M34 35 L34 133 L245 133" fill="none" stroke="#334A5D" stroke-width="0.76" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18.768" y="135.7" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">16</text>
+<text x="18.768" y="111.2" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">20</text>
+<text x="18.768" y="86.7" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">24</text>
+<text x="18.768" y="62.2" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">28</text>
+<text x="18.768" y="37.7" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">32</text>
+<text x="40.99843" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Mon</text>
+<text x="72.21729" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Tue</text>
+<text x="100.89914" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Wed</text>
+<text x="132.349" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Thu</text>
+<text x="164.80386" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Fri</text>
+<text x="193.55671" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Sat</text>
+<text x="222.54457" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Sun</text>
+</g>
+<g data-name="Coast line">
+<path d="M49.07143 114.625 L79.21429 96.25 L109.35714 90.125 L139.5 108.5 L169.64286 84 L199.78571 71.75 L229.92857 96.25" fill="none" stroke="#007E80" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M51.97143 114.625 C51.97143 116.22663 50.67305 117.525 49.07143 117.525 C47.4698 117.525 46.17143 116.22663 46.17143 114.625 C46.17143 113.02337 47.4698 111.725 49.07143 111.725 C50.67305 111.725 51.97143 113.02337 51.97143 114.625 Z" fill="#007E80" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82.11429 96.25 C82.11429 97.85163 80.81591 99.15 79.21429 99.15 C77.61266 99.15 76.31429 97.85163 76.31429 96.25 C76.31429 94.64837 77.61266 93.35 79.21429 93.35 C80.81591 93.35 82.11429 94.64837 82.11429 96.25 Z" fill="#007E80" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112.25714 90.125 C112.25714 91.72663 110.95877 93.025 109.35714 93.025 C107.75552 93.025 106.45714 91.72663 106.45714 90.125 C106.45714 88.52337 107.75552 87.225 109.35714 87.225 C110.95877 87.225 112.25714 88.52337 112.25714 90.125 Z" fill="#007E80" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M142.4 108.5 C142.4 110.10163 141.10163 111.4 139.5 111.4 C137.89837 111.4 136.6 110.10163 136.6 108.5 C136.6 106.89837 137.89837 105.6 139.5 105.6 C141.10163 105.6 142.4 106.89837 142.4 108.5 Z" fill="#007E80" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M172.54286 84 C172.54286 85.60163 171.24448 86.9 169.64286 86.9 C168.04123 86.9 166.74286 85.60163 166.74286 84 C166.74286 82.39837 168.04123 81.1 169.64286 81.1 C171.24448 81.1 172.54286 82.39837 172.54286 84 Z" fill="#007E80" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M202.68571 71.75 C202.68571 73.35163 201.38734 74.65 199.78571 74.65 C198.18409 74.65 196.88571 73.35163 196.88571 71.75 C196.88571 70.14837 198.18409 68.85 199.78571 68.85 C201.38734 68.85 202.68571 70.14837 202.68571 71.75 Z" fill="#007E80" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232.82857 96.25 C232.82857 97.85163 231.5302 99.15 229.92857 99.15 C228.32695 99.15 227.02857 97.85163 227.02857 96.25 C227.02857 94.64837 228.32695 93.35 229.92857 93.35 C231.5302 93.35 232.82857 94.64837 232.82857 96.25 Z" fill="#007E80" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-name="Inland line">
+<path d="M49.07143 96.25 L79.21429 65.625 L109.35714 53.375 L139.5 84 L169.64286 59.5 L199.78571 41.125 L229.92857 71.75" fill="none" stroke="#D65B30" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46.57143 93.75 L51.57143 93.75 L51.57143 98.75 L46.57143 98.75 Z" fill="#D65B30" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76.71429 63.125 L81.71429 63.125 L81.71429 68.125 L76.71429 68.125 Z" fill="#D65B30" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106.85714 50.875 L111.85714 50.875 L111.85714 55.875 L106.85714 55.875 Z" fill="#D65B30" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M137 81.5 L142 81.5 L142 86.5 L137 86.5 Z" fill="#D65B30" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167.14286 57 L172.14286 57 L172.14286 62 L167.14286 62 Z" fill="#D65B30" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M197.28571 38.625 L202.28571 38.625 L202.28571 43.625 L197.28571 43.625 Z" fill="#D65B30" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M227.42857 69.25 L232.42857 69.25 L232.42857 74.25 L227.42857 74.25 Z" fill="#D65B30" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<g id="B_-_Rainfall">
+<g data-name="Panel heading">
+<text x="261" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#11293D">b</text>
+<text x="283" y="20" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#11293D">Rainfall (mm)</text>
+</g>
+<g data-name="Grid">
+<path d="M283 108.5 L494 108.5" fill="none" stroke="#D7E1E6" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M283 84 L494 84" fill="none" stroke="#D7E1E6" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M283 59.5 L494 59.5" fill="none" stroke="#D7E1E6" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M283 35 L494 35" fill="none" stroke="#D7E1E6" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-name="Axes and ticks">
+<path d="M283 35 L283 133 L494 133" fill="none" stroke="#334A5D" stroke-width="0.76" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="272.384" y="135.7" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">0</text>
+<text x="272.384" y="111.2" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">5</text>
+<text x="267.768" y="86.7" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">10</text>
+<text x="267.768" y="62.2" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">15</text>
+<text x="267.768" y="37.7" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">20</text>
+<text x="289.99843" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Mon</text>
+<text x="321.21729" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Tue</text>
+<text x="349.89914" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Wed</text>
+<text x="381.349" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Thu</text>
+<text x="413.80386" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Fri</text>
+<text x="442.55671" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Sat</text>
+<text x="471.54457" y="146" font-family="Arial, sans-serif" font-size="8.3" font-weight="400" fill="#334A5D">Sun</text>
+</g>
+<g data-name="Coast bars">
+<path d="M288.82143 64.4 L297.42143 64.4 L297.42143 133 L288.82143 133 Z" fill="#007E80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318.96429 103.6 L327.56429 103.6 L327.56429 133 L318.96429 133 Z" fill="#007E80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M349.10714 123.2 L357.70714 123.2 L357.70714 133 L349.10714 133 Z" fill="#007E80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M379.25 44.8 L387.85 44.8 L387.85 133 L379.25 133 Z" fill="#007E80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M409.39286 88.9 L417.99286 88.9 L417.99286 133 L409.39286 133 Z" fill="#007E80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M439.53571 113.4 L448.13571 113.4 L448.13571 133 L439.53571 133 Z" fill="#007E80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M469.67857 69.3 L478.27857 69.3 L478.27857 133 L469.67857 133 Z" fill="#007E80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-name="Inland bars">
+<path d="M298.72143 93.8 L307.32143 93.8 L307.32143 133 L298.72143 133 Z" fill="#D65B30" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M328.86429 113.4 L337.46429 113.4 L337.46429 133 L328.86429 133 Z" fill="#D65B30" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.00714 118.3 L367.60714 118.3 L367.60714 133 L359.00714 133 Z" fill="#D65B30" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M389.15 74.2 L397.75 74.2 L397.75 133 L389.15 133 Z" fill="#D65B30" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M419.29286 108.5 L427.89286 108.5 L427.89286 133 L419.29286 133 Z" fill="#D65B30" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M449.43571 123.2 L458.03571 123.2 L458.03571 133 L449.43571 133 Z" fill="#D65B30" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M479.57857 98.7 L488.17857 98.7 L488.17857 133 L479.57857 133 Z" fill="#D65B30" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<g id="Shared_legend">
+<g data-name="Coast key">
+<path d="M210.41811 162.6 C210.41811 164.42254 208.94065 165.9 207.11811 165.9 C205.29557 165.9 203.81811 164.42254 203.81811 162.6 C203.81811 160.77746 205.29557 159.3 207.11811 159.3 C208.94065 159.3 210.41811 160.77746 210.41811 162.6 Z" fill="#007E80" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215.11811" y="165.5" font-family="Arial, sans-serif" font-size="8.6" font-weight="400" fill="#11293D">Coast</text>
+</g>
+<g data-name="Inland key">
+<path d="M262.11811 159.6 L268.11811 159.6 L268.11811 165.6 L262.11811 165.6 Z" fill="#D65B30" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273.11811" y="165.5" font-family="Arial, sans-serif" font-size="8.6" font-weight="400" fill="#11293D">Inland</text>
+</g>
+</g>
+</svg>
