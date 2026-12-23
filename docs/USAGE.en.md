@@ -1,6 +1,6 @@
 # Using Illustrator Figures
 
-[English README](../README.md) · [中文操作指南](USAGE.md)
+[English README](../README.en.md) · [中文操作指南](USAGE.md)
 
 ## What to install
 

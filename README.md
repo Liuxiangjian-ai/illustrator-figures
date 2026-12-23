@@ -1,101 +1,101 @@
-# Illustrator Figures
+# Illustrator Figures · 通用图稿排版
 
-**English** · [简体中文](README.zh-CN.md) · [Quick start](#run-an-example) · [User guide](docs/USAGE.en.md)
+**简体中文** · [English](README.en.md) · [运行示例](#运行示例) · [操作指南](docs/USAGE.md)
 
-Turn charts from different sources into **one editable Adobe Illustrator figure**. Give a coding assistant your files and a layout brief. It prepares a single `BuildFigures.jsx`. Run it once in Illustrator to save a native `.ai` file, reopen it for checks, and export a white-background PNG at 600 dpi by default.
+把不同软件导出的图表排成一张**能在 Adobe Illustrator 中继续编辑的组图**。把原稿和排版要求交给助手，拿到一个 `BuildFigures.jsx`，在 Illustrator 中运行一次。脚本会保存原生 `.ai` 文件，重新打开检查，默认导出白底 600 dpi PNG。
 
-## Six charts from one PowerPoint slide
+## 从一页 PPT 的六张图片到一张可编辑组图
 
 <table>
   <thead>
-    <tr><th width="100%" align="center">Before · PowerPoint</th></tr>
+    <tr><th width="100%" align="center">排版前 · PowerPoint</th></tr>
   </thead>
   <tbody>
-    <tr><td align="center" valign="middle"><a href="docs/images/film-before.png"><img width="100%" src="docs/images/film-before.png" alt="Six overlapping charts on a slide. The uptake chart covers parts of two bar charts, and the fonts and colors vary."></a></td></tr>
+    <tr><td align="center" valign="middle"><a href="docs/images/film-before.png"><img width="100%" src="docs/images/film-before.png" alt="PPT 中的六张图大小不一，字体和配色各异，中间的吸水率折线图遮住了两张柱状图。"></a></td></tr>
   </tbody>
 </table>
 
 <table>
   <thead>
-    <tr><th width="100%" align="center">After · Illustrator</th></tr>
+    <tr><th width="100%" align="center">排版后 · Illustrator</th></tr>
   </thead>
   <tbody>
-    <tr><td align="center" valign="middle"><a href="docs/images/film-after.png"><img width="100%" src="docs/images/film-after.png" alt="Six aligned panels labeled a through f. Each row pairs a curve plot with a bar chart, with the same four formulation colors throughout."></a></td></tr>
+    <tr><td align="center" valign="middle"><a href="docs/images/film-after.png"><img width="100%" src="docs/images/film-after.png" alt="六个分图按 a 到 f 排成三行两列，每一行左侧是曲线，右侧是对应的柱状图，四组配方跨图同色。"></a></td></tr>
   </tbody>
 </table>
 
-[Full-size original](docs/images/film-before.png) · [Full-size result](docs/images/film-after.png) · [Try the six-panel script](examples/film/BuildFigures.jsx)
+[放大看排版前](docs/images/film-before.png) · [放大看排版后](docs/images/film-after.png) · [试用六图脚本](examples/film/BuildFigures.jsx)
 
-> Use only the six images embedded in the slide. Pair each line chart with its bar chart. Give each formulation the same color throughout, and match the bar widths, line weights, and axis fonts.
+> 只用 PPT 里嵌入的六张图片，把曲线图和对应的柱状图排在同一行。每种配方在所有图中都用同一种颜色，统一柱宽、线宽、坐标轴字体和字号。
 
-Follow **F3** from the peak in panel **a** to the bar in **b**. The same coral color identifies F3 in all six panels. The figure has **6 layers, 42 groups, 204 paths, and 106 editable text objects**. In `Film.ai`, expand `e  Water uptake` and select `F3 uptake` to move the curve and its markers together.
+看 **F3** 这一组。图 **a** 里的珊瑚色曲线，对应图 **b** 里同色的柱子。沿着这个颜色，还能在下面两行找到 F3。整张图有 **6 个图层、42 个分组、204 条路径和 106 段可编辑文字**。打开 `Film.ai`，展开 `e  Water uptake` 图层，选中 `F3 uptake`，就能把这条曲线和它的标记一起移动。
 
-The example uses simulated film measurements. The six embedded PNGs were available separately, including the areas covered on the slide. Curves reconstructed from pixels are approximate. Use the original data when exact values matter.
+本例使用模拟的薄膜性能数据。PPT 内有六张独立的 PNG，提取后可以看到幻灯片上被遮挡的部分。从像素重建的曲线有读图误差，需要精确数值时请提供原始数据。
 
-## Run an example
+## 运行示例
 
-You need desktop Illustrator, a writable folder, and the listed fonts. Each example runs independently, without Python, Node.js, or a coding assistant.
+准备好桌面版 Illustrator、可写文件夹和下表中的字体即可。三个示例都能独立运行，无需安装 Python、Node.js 或 AI 助手。
 
-1. Download and extract the repository, then copy **just one** `BuildFigures.jsx` from the table below to a writable folder. On GitHub, you can also use **Download raw file** on the script page.
-2. In Illustrator, choose **File → Scripts → Other Script…** and select that file.
-3. Open `AI_output/` beside the script for the AI, PNG, and `check.txt`. Subsequent runs use numbered folders such as `AI_output_2/`.
+1. 下载并解压仓库，从下表任选一个示例，**只复制它的 `BuildFigures.jsx`** 到可写文件夹。也可以在 GitHub 的脚本页面点击 **Download raw file** 下载原文件。
+2. 在 Illustrator 中选择 **文件 → 脚本 → 其他脚本**，选中刚才的 JSX。
+3. 在脚本旁的 `AI_output/` 中查看 AI、PNG 和运行日志 `check.txt`。再次运行时，脚本会新建 `AI_output_2/` 等编号文件夹。
 
-| Standalone script | Artboard | Fonts | PNG target |
+| 单文件脚本 | 画板尺寸 | 所需字体 | PNG 目标分辨率 |
 | --- | --- | --- | --- |
-| [Six film charts](examples/film/BuildFigures.jsx) | 510 × 516 pt | Arial Regular and Bold | 600 dpi |
-| [Weather charts](examples/weather/BuildFigures.jsx) | 180 × 63 mm | Arial Regular and Bold | 600 dpi |
-| [Museum route](examples/museum/BuildFigures.jsx) | 170 × 50 mm | Segoe UI Semibold | 300 dpi |
+| [薄膜性能六图](examples/film/BuildFigures.jsx) | 510 × 516 pt | Arial 常规与粗体 | 600 dpi |
+| [气象组图](examples/weather/BuildFigures.jsx) | 180 × 63 mm | Arial 常规与粗体 | 600 dpi |
+| [博物馆导览图](examples/museum/BuildFigures.jsx) | 170 × 50 mm | Segoe UI Semibold | 300 dpi |
 
-The scripts include their drawing data. The `data/`, `groups/`, and optional `styles/` folders let you change and rebuild them. The file in `assets/` is a template.
+图元已经写入脚本。仓库中的 `data/`、`groups/` 和可选的 `styles/` 方便修改后重新生成脚本。`assets/` 下的文件是生成脚本用的模板。
 
-## Use your own files
+## 用自己的文件排版
 
-Install the **whole** `illustrator-figures` folder in your assistant’s skills directory, or keep it in your project and ask the assistant to read [SKILL.md](SKILL.md). The assistant needs file access and a way to run scripts. Only the generated JSX needs to travel to Illustrator.
+把**完整的 `illustrator-figures` 文件夹**放入助手的技能目录，或放进项目中让助手读取 [SKILL.md](SKILL.md)。助手需要能读写文件和运行脚本。到 Illustrator 这一步，只需带上生成的单个 JSX。
 
-> Use `$illustrator-figures` to arrange the four plots on slide 2 in two rows and two columns, 170 mm wide. Match the first plot’s type and line weights. Preserve the values, axis ranges, units, and panel order. Give each panel its own layer. Prepare one standalone JSX for an editable AI and a white-background PNG at 600 dpi. Save a new version and leave the source untouched.
+> 请用 `$illustrator-figures` 把 PPT 第 2 页的四张图排成两行两列，成品总宽 170 mm。以第一张图为样稿，统一字体和线宽。保留原始数值、坐标范围、单位和分图顺序，每个分图单独建图层。请生成一个可独立运行的 JSX，导出可编辑 AI 和白底 600 dpi PNG。另存新版本，保留原稿。
 
-| Starting material | What to expect |
+| 手头的素材 | 可以怎样处理 |
 | --- | --- |
-| Single-artboard AI or vector PDF | Edit a copy. Check linked assets, substituted fonts, and outlined text. |
-| PowerPoint or Word | Inspect slides, captions, and embedded objects. Rebuild only the requested content. |
-| PNG, JPEG, TIFF, or screenshot | Keep original pixels for photos. Rebuild verifiable labels and shapes separately. |
-| Multiple figures | One script can generate separate files with consistent naming and export settings. |
+| 单画板 AI、矢量 PDF | 在副本上修改，复核外链资源、字体替换和已转曲的文字。 |
+| PowerPoint、Word | 清点页面、图注和嵌入对象，提取指定内容后重排。 |
+| PNG、JPEG、TIFF 或截图 | 照片保留原始像素，能核实的文字和图形可以单独重建。 |
+| 多张图稿 | 一个脚本可批量生成多个独立文件，统一命名和导出设置。 |
 
-The JSX can contain copies of your source files. Share it only with people who may see those files. For a grouped PowerPoint version, ask for it in the same brief.
+JSX 可能内嵌源文件，分享前请确认接收者可以查看其中的素材。若还需要按分图分组的可编辑 PPT，请在排版时一并说明。
 
-## More examples
+## 更多示例
 
-### Two weather charts with one legend
+### 两张气象图，共用一个图例
 
-[![Two weather charts with different fonts and palettes become aligned panels sharing one legend. Teal marks the coast and orange marks the inland site.](docs/images/weather-en.png)](examples/weather/preview.svg)
+[![排版前的两张气象图使用不同的字体和颜色。排版后绘图区对齐，共用图例，海岸站统一为青色，内陆站统一为橙色。](docs/images/weather-zh.png)](examples/weather/preview.svg)
 
-[Vector preview](examples/weather/preview.svg) · [Temperature source](examples/weather/source/temperature.svg) · [Rainfall source](examples/weather/source/rainfall.svg) · [Sample data](examples/weather/source/weekly.csv)
+[矢量预览](examples/weather/preview.svg) · [原始折线图](examples/weather/source/temperature.svg) · [原始柱状图](examples/weather/source/rainfall.svg) · [示例数据](examples/weather/source/weekly.csv)
 
-Both layouts use the same 28 simulated values. The [drawing](examples/weather/data/Weather.txt) and [group list](examples/weather/groups/Weather.txt) define 3 layers, 12 groups, 30 text objects, and 42 paths. In Illustrator, expand `A - Daily high` and select `Coast line` to edit the coastal temperature series.
+两版使用同一组 28 个模拟观测值。[图元文件](examples/weather/data/Weather.txt)和[分组清单](examples/weather/groups/Weather.txt)定义了 3 个图层、12 个分组、30 段文字和 42 条路径。展开 `A - Daily high` 图层，选中 `Coast line`，就能单独修改海岸站的气温曲线和标记。
 
-**Try an edit in PowerPoint.** Open [Weather.pptx](examples/weather/Weather.pptx) and hide `Shared legend` in the Selection Pane. Both charts stay in place. The slide contains editable text and paths.
+**也可以在 PowerPoint 里试。** 打开 [Weather.pptx](examples/weather/Weather.pptx)，在「选择窗格」中隐藏 `Shared legend` 分组，两张图会留在原位。文字和路径都能单独编辑。
 
-### A museum route with movable stops
+### 单独移动导览图中的一个站点
 
-![Four illustrated stops connected by arrows, from Entrance through Gallery and Shop to Exit.](examples/museum-preview.png)
+![博物馆导览图从左到右排列入口、展厅、商店和出口，用三个箭头连接四个站点。](examples/museum-preview.png)
 
-Open `Museum_Route_v1.ai` and expand `Museum stops`. Change the label in `Stop 02 - Gallery` or move the group with its icon and background. The three arrows have separate groups in `Route arrows`.
+打开 `Museum_Route_v1.ai`，展开 `Museum stops` 图层。进入 `Stop 02 - Gallery` 分组，可以单独改文字，也可以把图标、文字和底色一起移动。三支箭头分别放在 `Route arrows` 图层的三个组中。
 
-## Rebuild and verify locally
+## 在本地生成脚本并核验成图
 
-Run the command below from the repository root with Python 3.10 or later. It packages the [drawing](examples/film/data/Film.txt), [groups](examples/film/groups/Film.txt), and [styles](examples/film/styles/Film.json) into one script. Use a new output directory each time.
+在仓库根目录使用 Python 3.10 或更高版本运行下面的命令，把[图元](examples/film/data/Film.txt)、[分组](examples/film/groups/Film.txt)和[样式](examples/film/styles/Film.json)写进单个脚本。每次为 `--out` 指定一个新目录。
 
 ```sh
 python scripts/prepare.py --drawings examples/film --out ../film_job --dpi 600
 ```
 
-Run `../film_job/BuildFigures.jsx` in Illustrator. Then check the reopen log and render a PNG with DPI metadata from the PDF-compatible AI.
+在 Illustrator 中运行 `../film_job/BuildFigures.jsx`。导出完成后，执行以下命令核对复开日志，并从 AI 的 PDF 兼容内容渲染带分辨率信息的 PNG。
 
 ```sh
 python -m pip install -r requirements.txt
 python scripts/verify.py ../film_job/AI_output --out ../film_qa --dpi 600
 ```
 
-Review `../film_qa/report.json` and inspect the image for cropping, missing labels, and color changes.
+查看 `../film_qa/report.json`，对照原稿检查文字、裁切和配色。
 
-[Input formats and troubleshooting](docs/USAGE.en.md) · [Assistant instructions in Chinese](SKILL.md) · [Drawing format in Chinese](references/workflow.md)
+[安装与常见问题](docs/USAGE.md) · [助手工作流程](SKILL.md) · [版式与图元规范](references/workflow.md) · [可编辑 PPT](references/ppt.md)

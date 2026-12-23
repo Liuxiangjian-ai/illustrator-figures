@@ -1,6 +1,6 @@
 # 操作指南
 
-[返回中文首页](../README.zh-CN.md) · [English user guide](USAGE.en.md) · [输入格式](../references/input.md) · [图元规范](../references/workflow.md) · [PPT 输出](../references/ppt.md)
+[返回中文首页](../README.md) · [English user guide](USAGE.en.md) · [输入格式](../references/input.md) · [图元规范](../references/workflow.md) · [PPT 输出](../references/ppt.md)
 
 ## 选择工作方式
 
