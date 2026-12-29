@@ -52,7 +52,7 @@ The scripts include their drawing data. The `data/`, `groups/`, and optional `st
 
 Install the **whole** `illustrator-figures` folder in your assistant’s skills directory, or keep it in your project and ask the assistant to read [SKILL.md](SKILL.md). The assistant needs file access and a way to run scripts. Only the generated JSX needs to travel to Illustrator.
 
-> Use `$illustrator-figures` to arrange the four plots on slide 2 in two rows and two columns, 170 mm wide. Match the first plot’s type and line weights. Preserve the values, axis ranges, units, and panel order. Give each panel its own layer. Prepare one standalone JSX for an editable AI and a white-background PNG at 600 dpi. Save a new version and leave the source untouched.
+> Use `$illustrator-figures` to arrange the four plots on slide 2 in two rows and two columns, 170 mm wide. Match the first plot’s type and line weights. Preserve the values, axis ranges, units, and panel order. Give each panel its own layer.
 
 | Starting material | What to expect |
 | --- | --- |
@@ -61,7 +61,9 @@ Install the **whole** `illustrator-figures` folder in your assistant’s skills 
 | PNG, JPEG, TIFF, or screenshot | Keep original pixels for photos. Rebuild verifiable labels and shapes separately. |
 | Multiple figures | One script can generate separate files with consistent naming and export settings. |
 
-The JSX can contain copies of your source files. Share it only with people who may see those files. For a grouped PowerPoint version, ask for it in the same brief.
+By default, you get an editable AI file and a white-background PNG at 600 dpi. Even when you start with a slide deck, the assistant skips the PowerPoint prompt. You can request an editable PowerPoint version grouped by panel up front or later.
+
+The JSX can contain copies of your source files. Share it only with people who may see those files.
 
 ## More examples
 
